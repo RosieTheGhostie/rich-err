@@ -1,0 +1,15 @@
+[package]
+name = "rich-err"
+version = "0.1.0"
+authors = ["RosieTheGhostie"]
+edition = "2024"
+description = "A highly detailed error type for compilers, tracebacks, etc."
+documentation = "https://docs.rs/rich-err/latest/"
+readme = "README.md"
+repository = "https://github.com/RosieTheGhostie/rich-err"
+keywords = ["error", "compiler", "traceback"]
+categories = ["development-tools", "parsing"]
+license = "MIT"
+
+[dependencies]
+ariadne = "0.5.1"
